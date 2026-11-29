@@ -14,13 +14,14 @@ class Solution {
         if(root == null){
             return new Pair(null,0);
         }
+
         Pair left = dfs(root.left);
         Pair right = dfs(root.right);
 
         if(left.h == right.h){
             return new Pair(root,left.h+1);
         }
-        else if(left.h > right.h){
+        if(left.h >right.h){
             return new Pair(left.node,left.h+1);
         }
         else{
