@@ -7,7 +7,7 @@ class Solution {
         }
         long leftsum = 0;
         long mindiff = Long.MAX_VALUE;
-        long ans = 0;
+        int ans = 0;
         for(int i = 0;i<n;i++){
             leftsum += nums[i];
 
@@ -22,6 +22,6 @@ class Solution {
                 ans =i;
             }
         }
-        return (int)ans;
+        return ans;
     }
 }
