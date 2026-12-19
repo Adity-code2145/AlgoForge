@@ -138,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Adity-code2145/AlgoForge/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1872-stone-game-viii](https://github.com/Adity-code2145/AlgoForge/tree/master/1872-stone-game-viii) |
 | [1882-process-tasks-using-servers](https://github.com/Adity-code2145/AlgoForge/tree/master/1882-process-tasks-using-servers) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Adity-code2145/AlgoForge/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/Adity-code2145/AlgoForge/tree/master/1992-find-all-groups-of-farmland) |
 | [2029-stone-game-ix](https://github.com/Adity-code2145/AlgoForge/tree/master/2029-stone-game-ix) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Adity-code2145/AlgoForge/tree/master/2088-count-fertile-pyramids-in-a-land) |
@@ -238,6 +239,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1844-replace-all-digits-with-characters](https://github.com/Adity-code2145/AlgoForge/tree/master/1844-replace-all-digits-with-characters) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/Adity-code2145/AlgoForge/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [1927-sum-game](https://github.com/Adity-code2145/AlgoForge/tree/master/1927-sum-game) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Adity-code2145/AlgoForge/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/Adity-code2145/AlgoForge/tree/master/2024-maximize-the-confusion-of-an-exam) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Adity-code2145/AlgoForge/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Adity-code2145/AlgoForge/tree/master/2124-check-if-all-as-appears-before-all-bs) |
@@ -406,6 +408,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0680-valid-palindrome-ii](https://github.com/Adity-code2145/AlgoForge/tree/master/0680-valid-palindrome-ii) |
 | [0844-backspace-string-compare](https://github.com/Adity-code2145/AlgoForge/tree/master/0844-backspace-string-compare) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Adity-code2145/AlgoForge/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Adity-code2145/AlgoForge/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/Adity-code2145/AlgoForge/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [3584-maximum-product-of-first-and-last-elements-of-a-subsequence](https://github.com/Adity-code2145/AlgoForge/tree/master/3584-maximum-product-of-first-and-last-elements-of-a-subsequence) |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/Adity-code2145/AlgoForge/tree/master/3734-lexicographically-smallest-palindromic-permutation-greater-than-target) |
